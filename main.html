@@ -1,16 +1,136 @@
 <!DOCTYPE html>
-
 <html>
-
 <head>
-	<link rel="stylesheet" href="styles.css">
-</head>
+    <title>HTML Assignment #3</title>
+    <style>
+        table {
+            border: 1px solid black;
+            border-spacing: 1px;
+        }
 
+        td {
+            border: 1px solid black;
+            padding: 1px;
+        }
+
+        .middle {
+            margin: auto;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .right {
+            text-align: right;
+        }
+
+        .green {
+            background-color: green;
+        }
+
+        .blue {
+            background-color: blue;
+        }
+
+        #t-image {
+            text-align: center;
+        }
+
+        img {
+            width: 220px;
+            height: 150px;
+        }
+    </style>
+</head>
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+
+    <h3 style="text-align: center;">HTML Assignment #3</h3>
+
+    <!-- TABLE 1 -->
+    <table id="table-1" class="middle" width="600">
+        <tr>
+            <td>left</td>
+            <td>center</td>
+            <td class="right">right</td>
+        </tr>
+
+        <tr class="center">
+            <td>left</td>
+            <td>center</td>
+            <td class="right">right</td>
+        </tr>
+
+        <tr>
+            <td>left</td>
+            <td>center</td>
+            <td class="right">right</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- TABLE 2 -->
+    <table id="table-2" class="middle" width="600">
+        <tr>
+            <td id="t21" colspan="6"></td>
+        </tr>
+
+        <tr>
+            <td rowspan="4"></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td colspan="3"></td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td colspan="3"></td>
+            <td></td>
+        </tr>
+
+        <tr>
+            <td colspan="6"></td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- TABLE 3 -->
+    <table id="table-3" class="middle" width="600">
+        <tr class="green">
+            <td colspan="3"></td>
+        </tr>
+
+        <tr>
+            <td width="200"></td>
+            <td id="t-image" width="200">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9"
+                     alt="Basketball player">
+            </td>
+            <td width="200"></td>
+        </tr>
+
+        <tr class="blue">
+            <td colspan="3"></td>
+        </tr>
+    </table>
 
 </body>
-
 </html>
